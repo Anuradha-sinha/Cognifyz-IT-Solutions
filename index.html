@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Front-end development internship project demonstrating HTML, CSS, JavaScript, API integration, Bootstrap and Sass.">
+    <title>Front-End Development | Internship Project</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark project-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Frontend Journey</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav"
+                    aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="siteNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#learning">Learning</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#postsSection">API Demo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero py-5">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill text-bg-light mb-3">COGNIFYZ TECHNOLOGIES · INTERNSHIP PROJECT</span>
+                    <h1 class="display-4 fw-bold">Hello, I'm Anuradha Sinha </h1>
+                    <p>welcome to my front-end project.</p>
+                    <div class="col-md-4 text-center">
+                <img src="pic_me.jpg" alt="A photo of me" class="img-fluid rounded-circle">
+            </div>
+                    <p class="lead mt-3">I am learning to build responsive, accessible and interactive websites using modern front-end technologies.</p>
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a href="#learning" class="btn btn-light btn-lg">Explore my work</a>
+                        <button id="colorButton" class="btn btn-outline-light btn-lg" type="button">Change page theme</button>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="hero-card">
+                        <div class="code-dots"><span></span><span></span><span></span></div>
+                        <p class="text-white-50 mb-2">INTERNSHIP TASK PROGRESS</p>
+                        <h2 class="h3 text-white">Learning through practice</h2>
+                        <div class="progress mt-4" role="progressbar" aria-label="Tasks completed" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: 100%">8 of 8 tasks</div>
+                        </div>
+                        <p class="small text-white-50 mt-3 mb-0">HTML · CSS · JavaScript · Bootstrap · Sass</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="learning" class="container py-5">
+            <div class="text-center mb-4">
+                <p class="section-label">MY LEARNING PATH</p>
+                <h2 class="fw-bold">What I have practised</h2>
+                <p class="text-secondary">A short overview of the eight tasks in the internship brief.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3"><article class="card task-card h-100"><div class="card-body"><span class="task-number">01</span><h3 class="h5 mt-3">HTML Basics</h3><p class="card-text">Page structure, headings, paragraphs and images.</p></div></article></div>
+                <div class="col-md-6 col-lg-3"><article class="card task-card h-100"><div class="card-body"><span class="task-number">02</span><h3 class="h5 mt-3">Inline CSS</h3><p class="card-text">Styling text, colours and backgrounds directly in HTML.</p></div></article></div>
+                <div class="col-md-6 col-lg-3"><article class="card task-card h-100"><div class="card-body"><span class="task-number">03</span><h3 class="h5 mt-3">Responsive Design</h3><p class="card-text">Using flexible layouts and media queries for devices.</p></div></article></div>
+                <div class="col-md-6 col-lg-3"><article class="card task-card h-100"><div class="card-body"><span class="task-number">04</span><h3 class="h5 mt-3">Interactive Button</h3><p class="card-text">Using JavaScript events to change the page theme.</p></div></article></div>
+                <div class="col-md-6 col-lg-3"><article class="card task-card h-100"><div class="card-body"><span class="task-number">05</span><h3 class="h5 mt-3">API Integration</h3><p class="card-text">Fetching JSON data and displaying it on the page.</p></div></article></div>
+                <div class="col-md-6 col-lg-3"><article class="card task-card h-100"><div class="card-body"><span class="task-number">06</span><h3 class="h5 mt-3">Form Validation</h3><p class="card-text">Checking user input and showing helpful feedback.</p></div></article></div>
+                <div class="col-md-6 col-lg-3"><article class="card task-card h-100"><div class="card-body"><span class="task-number">07</span><h3 class="h5 mt-3">Bootstrap</h3><p class="card-text">Building consistent layouts with framework components.</p></div></article></div>
+                <div class="col-md-6 col-lg-3"><article class="card task-card h-100"><div class="card-body"><span class="task-number">08</span><h3 class="h5 mt-3">Sass</h3><p class="card-text">Organising styles with variables and nested rules.</p></div></article></div>
+            </div>
+        </section>
+
+        <section id="postsSection" class="demo-section py-5">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+                    <div><h2 class="fw-bold mb-0">Latest Posts</h2></div>
+                    <button id="loadPosts" class="btn btn-primary" type="button">Refresh posts</button>
+                </div>
+                <p id="apiStatus" class="text-secondary" aria-live="polite">Loading posts...</p>
+                <div id="posts" class="row g-3"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="form-panel">
+                        <p class="section-label">FORM VALIDATION</p>
+                        <h2 class="fw-bold">Contact Details</h2>
+                        <p class="text-secondary">Please complete the fields below.</p>
+                        <form id="contactForm" novalidate>
+                            <div class="mb-3">
+                                <label for="name" class="form-label fw-semibold">Full name</label>
+                                <input id="name" name="name" class="form-control" type="text" placeholder="Enter your name" required>
+                                <div id="nameError" class="field-error" aria-live="polite"></div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-semibold">Email address</label>
+                                <input id="email" name="email" class="form-control" type="email" placeholder="xyz@example.com" required>
+                                <div id="emailError" class="field-error" aria-live="polite"></div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label fw-semibold">Message</label>
+                                <textarea id="message" name="message" class="form-control" rows="4" placeholder="Write at least 10 characters" required></textarea>
+                                <div id="messageError" class="field-error" aria-live="polite"></div>
+                            </div>
+                            <button class="btn btn-primary" type="submit">Submit</button>
+                            <p id="formStatus" class="form-success mt-3 mb-0" role="status"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="project-footer py-4 text-center text-white">
+        <div class="container"><p class="mb-1 fw-semibold">Cognifyz Technologies – Front-End Development Internship</p><p class="small mb-0">Created for learning and demonstrating front-end development skills.</p></div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

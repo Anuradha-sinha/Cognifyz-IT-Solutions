@@ -1,0 +1,114 @@
+body {
+  color: #253453;
+  background: white;
+  font-family: Arial, sans-serif;
+}
+
+.project-navbar { background: #111a2d; }
+.project-navbar .nav-link { color: rgba(255,255,255,.85); }
+.project-navbar .nav-link:hover,
+.project-navbar .nav-link:focus { color: white; }
+
+.hero {
+  color: white;
+  background: linear-gradient(125deg, #adadb0, #465a7c);
+}
+.hero .hero-card {
+  padding: 30px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 16px;
+  background: rgba(255,255,255,.1);
+  box-shadow: 0 15px 35px rgba(0,0,0,.12);
+}
+.hero .code-dots { display: flex; gap: 7px; margin-bottom: 28px; }
+.hero .code-dots span {
+  width: 10px; height: 10px; border-radius: 50%; background: #d97745;
+}
+.hero .progress-bar { background: #d97745; }
+.hero .btn { color: #26324a; font-weight: 700; }
+
+.section-label {
+  color: #d97745;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.skills-section { background: #f5f7fb; }
+.skills-section .skill-card {
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 7px 22px rgba(38,50,74,.07);
+  transition: transform .2s ease;
+}
+.skills-section .skill-card:hover { transform: translateY(-5px); }
+.skills-section .skill-card h3 { color: #d97745; font-weight: 700; }
+.project-footer { background: #26324a; }
+
+@media (max-width: 576px) {
+  .hero { text-align: center; }
+  .hero .hero-card { text-align: left; }
+}
+
+
+
+.hero .display-4 { max-width: 760px; }
+.task-card {
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 7px 22px rgba(38,50,74,.07);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.task-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(38,50,74,.12);
+}
+.task-number {
+  display: inline-grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 12px;
+  color: white;
+  background: #d97745;
+  font-weight: 700;
+}
+.demo-section { background: #f5f7fb; }
+.form-panel {
+  padding: 30px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 7px 22px rgba(38,50,74,.07);
+}
+.field-error { min-height: 18px; margin-top: 4px; color: #c62828; font-size: .85rem; }
+.form-control.is-invalid { border-color: #c62828; }
+.form-success { color: #237443; font-weight: 600; }
+.post-card {
+  height: 100%;
+  padding: 20px;
+  border-left: 4px solid #d97745;
+  border-radius: 12px;
+  background: white;
+}
+.post-card h3 { font-size: 1.05rem; text-transform: capitalize; }
+.post-card p { color: #5d6678; margin-bottom: 0; }
+
+body.blue-theme {
+  background: #eaf4ff;
+  .demo-section { background: #dcecff; }
+}
+
+body.pink-theme {
+  background: #ffe4ec;
+  .demo-section { background: #ffd0de; }
+}
+
+body.green-theme {
+  background: #eaf7ea;
+  .demo-section { background: #d8efd8; }
+}
+
+@media (max-width: 576px) {
+  .form-panel { padding: 22px; }
+  .hero .display-4 { font-size: 2.4rem; }
+}
+

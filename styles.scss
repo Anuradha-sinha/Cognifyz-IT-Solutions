@@ -1,0 +1,103 @@
+
+$navy: #26324a;
+$orange: #d97745;
+$cream: #fff8e8;
+$light-bg: #f5f7fb;
+$text: #26324a;
+$radius: 16px;
+
+body {
+  color: $text;
+  background: white;
+  font-family: Arial, sans-serif;
+}
+
+.project-navbar {
+  background: $navy;
+
+  .nav-link {
+    color: rgba(white, 0.85);
+
+    &:hover,
+    &:focus {
+      color: white;
+    }
+  }
+}
+
+.hero {
+  color: white;
+  background: linear-gradient(125deg, $navy, #465a7c);
+
+  .hero-card {
+    padding: 30px;
+    border: 1px solid rgba(white, 0.2);
+    border-radius: $radius;
+    background: rgba(white, 0.1);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+  }
+
+  .code-dots {
+    display: flex;
+    gap: 7px;
+    margin-bottom: 28px;
+
+    span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: $orange;
+    }
+  }
+
+  .progress-bar {
+    background: $orange;
+  }
+
+  .btn {
+    color: $navy;
+    font-weight: 700;
+  }
+}
+
+.section-label {
+  color: $orange;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.skills-section {
+  background: $light-bg;
+
+  .skill-card {
+    border: 0;
+    border-radius: $radius;
+    box-shadow: 0 7px 22px rgba($navy, 0.07);
+    transition: transform 0.2s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+
+    h3 {
+      color: $orange;
+      font-weight: 700;
+    }
+  }
+}
+
+.project-footer {
+  background: $navy;
+}
+
+@media (max-width: 576px) {
+  .hero {
+    text-align: center;
+
+    .hero-card {
+      text-align: left;
+    }
+  }
+}
+
