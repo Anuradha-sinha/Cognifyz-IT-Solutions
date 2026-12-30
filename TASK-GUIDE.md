@@ -1,4 +1,4 @@
-# Task-by-task guide
+# Tasks
 
 ## Level 1 – Beginner
 - Task 1: `index.html` includes doctype, html, head, body, title, headings, paragraphs, image and browser-ready markup.
